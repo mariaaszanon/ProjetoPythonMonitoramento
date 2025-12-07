@@ -1,0 +1,11 @@
+===== RELATÓRIO DE PRODUTIVIDADE =====
+
+Data: 29/11/2025
+Horário: 15:58:06
+
+Total de cliques: 5
+Total de teclas: 40
+
+Tempo ativo: 20s
+Tempo inativo: 3s
+=======================================
